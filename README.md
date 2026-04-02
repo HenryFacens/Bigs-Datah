@@ -66,7 +66,7 @@ Métricas: Accuracy, F1-score, Matriz de confusão.
 
 ```bash
 docker >= 24.0 && docker compose >= 2.0
-pip install pyarrow pandas pyspark
+pip install pyarrow pyspark
 ```
 
 ---
