@@ -16,9 +16,9 @@ df.printSchema()
 # Voos por empresa
 (
     df.groupBy("nm_empresa")
-      .count()
-      .orderBy("count", ascending=False)
-      .show(10)
+    .count()
+    .orderBy("count", ascending=False)
+    .show(10)
 )
 
 spark.stop()

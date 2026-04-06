@@ -25,6 +25,7 @@ services:
     networks:
       - spark-net
     volumes:
+      - ./spark-work:/opt/spark/work
       - ./data:/data
       - ./jobs:/jobs
 
